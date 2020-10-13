@@ -1,4 +1,4 @@
-![Cloudhaven Banner](https://i.imgur.com/jgGwW1j.png)
+![Cloudhaven Banner](https://i.imgur.com/As8pKrJ.png)
 
 Welcome to the Turtle wiki!
 

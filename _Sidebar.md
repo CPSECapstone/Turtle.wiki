@@ -6,3 +6,4 @@
 **Getting Started**
 
 * [Coding Standards](https://github.com/CPSECapstone/Turtle/wiki/Coding-Standards)
+* [Git / Jira Workflow](https://github.com/CPSECapstone/Turtle/wiki/Git---Jira-Workflow)

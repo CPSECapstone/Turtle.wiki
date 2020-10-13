@@ -7,3 +7,4 @@
 
 * [Coding Standards](https://github.com/CPSECapstone/Turtle/wiki/Coding-Standards)
 * [Git / Jira Workflow](https://github.com/CPSECapstone/Turtle/wiki/Git---Jira-Workflow)
+* [Story Point Estimations](https://github.com/CPSECapstone/Turtle/wiki/Story-Point-Estimations)

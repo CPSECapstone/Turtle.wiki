@@ -2,7 +2,7 @@
 
 Welcome to the Turtle wiki!
 
-This will eventually hold artifacts for the CloudHaven project
+This wiki will hold more detailed documentation about our Cloudhaven application. Please see the sidebar to navigate to helpful pages to get started and to learn more.
 
 Thanks,
 Team Turtles

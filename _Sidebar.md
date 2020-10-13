@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/CPSECapstone/Turtle/wiki)
 * [UML](https://github.com/CPSECapstone/Turtle/wiki/UML-Diagram)
-* [Tech Stack]()
+* [Tech Stack](https://github.com/CPSECapstone/Turtle/wiki/Tech-Stack)
 
 **Getting Started**
 

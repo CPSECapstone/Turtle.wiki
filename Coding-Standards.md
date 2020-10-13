@@ -22,6 +22,6 @@ The following is a list of the general coding standards for the CloudHaven proje
 
 
 Recommended Procedures
-Style checker suggestion: prettier
-Style linter suggestion: ESLint
-Style file format suggestion: react styled component
+1. Style checker suggestion: prettier
+2. Style linter suggestion: ESLint
+3. Style file format suggestion: react styled component

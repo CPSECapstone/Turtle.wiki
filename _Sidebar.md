@@ -5,4 +5,4 @@
 
 **Getting Started**
 
-* [Coding Standards]()
+* [Coding Standards](https://github.com/CPSECapstone/Turtle/wiki/Coding-Standards)

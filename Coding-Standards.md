@@ -1,6 +1,6 @@
 **Coding Standards**
 
-The following is a list of the general coding Standards for our Cloudhaven project. Each developer is expected to follow these standards.
+The following is a list of the general coding standards for the CloudHaven project. Each developer is expected to follow these standards.
 
 * TDD
 * Always end with ;

@@ -3,7 +3,7 @@
 * [Home](https://github.com/CPSECapstone/Turtle/wiki)
 * [UML](https://github.com/CPSECapstone/Turtle/wiki/UML-Diagram)
 * [Tech Stack](https://github.com/CPSECapstone/Turtle/wiki/Tech-Stack)
-* [Logic Flow Diagram]()
+* [Logic Flow Diagram](https://github.com/CPSECapstone/Turtle/wiki/Logic-Flow-Diagram)
 
 **Getting Started**
 
